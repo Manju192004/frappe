@@ -1,0 +1,9 @@
+### Module 02 — Frappe Ecosystem & HRMS Product Overview
+
+| Field / Check | Details |
+| :--- | :--- |
+| Module Name | Module 02 — Frappe Ecosystem & HRMS Product Overview |
+| Cast Recording | `frappe/record/frappe.cast` |
+| TXT Output File | `frappe/record/m02_output.txt` |
+| Reference Pins | `frappe/hrms @ 39f01f6` (GPL-3.0), `frappe/frappe @ version-15` (MIT) |
+| Status | Completed |

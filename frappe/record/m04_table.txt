@@ -1,0 +1,10 @@
+| Check / Field | Result |
+| :--- | :--- |
+| Module | Module 04 — System Architecture & Component Mapping |
+| Bench CLI Version | 5.31.1 |
+| Site Config Path | sites/site1.local/site_config.json |
+| Common Config Path | sites/common_site_config.json |
+| WARN: Command not being executed in bench directory | WARN: Command not being executed in bench directory (No such option: --site) |
+| Saved Output TXT | frappe/record/m04_show_config.txt |
+| Saved Table TXT | frappe/record/m04_table.txt |
+| Cast Recording | frappe/record/frappe.cast |

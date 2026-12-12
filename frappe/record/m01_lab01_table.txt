@@ -1,0 +1,12 @@
+### Lab 01 — Funnel Arithmetic
+
+| Metric / Item | Value |
+| :--- | :--- |
+| Module / Lab Name | Lab 01 — Funnel Arithmetic |
+| Cast Recording | `frappe/record/frappe.cast` |
+| TXT Output File | `frappe/record/m01_lab01_output.txt` |
+| Funnel Counts | 100 applications -> 25 screened -> 10 interviewed -> 3 offers -> 2 hires |
+| Stage Conversions | 25% -> 40% -> 30% -> 66.7% (2.0% overall) |
+| Screening Time (8 min/app) | 800 min total (400 min per hire) |
+| Duplicate Outreach Overhead | 30% extra outreach volume |
+| Status | Executed |
