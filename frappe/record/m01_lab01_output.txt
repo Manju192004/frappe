@@ -1,0 +1,8 @@
+=== LAB 01: FUNNEL ARITHMETIC ===
+App -> Screened: 25%
+Screened -> Interviewed: 40%
+Interviewed -> Offered: 30%
+Offered -> Hired: 66.7%
+Overall App -> Hire: 2.0%
+Total screening minutes: 800 min (400 min per hire)
+30% duplicate outreach overhead: +30% extra emails per 100 outreach

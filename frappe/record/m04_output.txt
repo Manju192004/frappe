@@ -1,0 +1,15 @@
+=== MODULE 04: RUNTIME & BENCH VERIFICATION ===
+bench: not found
+supervisorctl: not found
+total 32
+drwxrwxrwx+  7 codespace root      4096 Dec 12 05:55 .
+drwxr-xrwx+  5 codespace root      4096 Dec 12 05:32 ..
+drwxrwxrwx+  8 codespace root      4096 Dec 12 05:33 .git
+-rw-rw-rw-   1 codespace root         8 Dec 12 05:32 README.md
+drwxrwxrwx+  3 codespace codespace 4096 Dec 12 05:53 frappe
+drwxrwxrwx+ 12 codespace codespace 4096 Dec 12 05:56 frappe-src
+drwxrwxrwx+ 12 codespace codespace 4096 Dec 12 05:55 hrms-src
+drwxrwxrwx+  2 codespace codespace 4096 Dec 12 05:47 records
+curl: (6) Could not resolve host: site1.local
+api: unreachable
+enqueue check: frappe.utils.print_format.download_pdf (Job Applicant, x)

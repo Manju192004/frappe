@@ -1,0 +1,14 @@
+Cloning into 'hrms-src'...
+Cloning into 'frappe-src'...
+557e5b1
+6:__version__ = "17.0.0-dev"
+### GNU GENERAL PUBLIC LICENSE
+
+Version 3, 29 June 2007
+84:website_generators = ["Job Opening"]
+180:doc_events = {
+274:scheduler_events = {
+17
+82:[tool.bench.frappe-dependencies]
+83-frappe = ">=17.0.0-dev,<18.0.0"
+84-erpnext = ">=17.0.0-dev,<18.0.0"

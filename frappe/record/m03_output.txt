@@ -1,0 +1,25 @@
+=== MODULE 03: REPO WALK ===
+employee_onboarding
+exit_interview
+interview
+interview_detail
+interview_feedback
+interview_type
+interviewer
+job_applicant
+job_applicant_source
+job_offer
+job_offer_component
+job_offer_term
+job_offer_term_template
+job_opening
+job_opening_template
+job_requisition
+offer_term
+32:  "source_and_rating_section",
+33:  "source",
+34:  "source_name",
+83:   "fieldname": "source",
+89:   "depends_on": "eval: doc.source==\"Employee Referral\" ",
+90:   "fieldname": "source_name",
+178:   "fieldname": "source_and_rating_section",
